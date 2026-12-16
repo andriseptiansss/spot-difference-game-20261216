@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Twin Greenhouses — spot the difference</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #14201b;
+    min-height: 100vh;
+  }
+  body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  #stage {
+    display: block;
+    width: min(1280px, 100vw);
+    height: auto;
+    aspect-ratio: 1280 / 720;
+    cursor: pointer;
+    outline: none;
+    -webkit-tap-highlight-color: transparent;
+  }
+</style>
+</head>
+<body>
+<canvas id="stage" width="1280" height="720" tabindex="0"
+        aria-label="Twin Greenhouses, a spot the difference game. Click a difference in either picture, or move the ring with the arrow keys and press Enter."></canvas>
+<script src="src/levels.js"></script>
+<script src="src/draw.js"></script>
+<script src="src/sound.js"></script>
+<script src="src/game.js"></script>
+</body>
+</html>
